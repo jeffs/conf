@@ -10,8 +10,8 @@ theme = 'jeffs_base16_terminal'
 # `gw` shortcuts are unreadable.
 # theme = "amberwood"
 
-editor.default-yank-register = "+"
-editor.mouse-yank-register = "+"
+# editor.default-yank-register = "+"
+# editor.mouse-yank-register = "+"
 editor.true-color = true
 editor.text-width = 80
 

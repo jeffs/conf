@@ -130,6 +130,8 @@ formatter = { command = "squint" }
 [[language]]
 name = "swift"
 auto-format = true
+# xcode-build-server writes `buildServer.json` at the root of Xcode projects.
+roots = ["buildServer.json", "Package.swift"]
 # `swift-format` ships with the Xcode command line tools. Reading from stdin
 # requires an explicit `-`; without it, the tool warns and is deprecated.
 formatter = { command = "swift-format", args = ["-"] }

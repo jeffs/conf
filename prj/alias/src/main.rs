@@ -215,7 +215,8 @@ fn main() {
         "t7" => Exe::Eza.exec_with(t_depth(7), args),
         "t8" => Exe::Eza.exec_with(t_depth(8), args),
         "t9" => Exe::Eza.exec_with(t_depth(9), args),
-        "tree" => Exe::Eza.exec_with(&t_args[1..], args),
+        "tl" => Exe::Eza.exec_with([&t_args[..], &["--long"]].concat(), args),
+        "tree" => Exe::Eza.exec_with(&t_args[1..], args), // omit --git-ignore
 
         _ => {
             eprintln!("error: {name}: bad alias");
