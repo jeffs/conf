@@ -123,7 +123,7 @@ c = ':buffer-close'
 d = ":pipe sed '1s/^/dbg!(/;$s/$/)/'"
 
 f = ':format'
-h = ':toggle lsp.dis(p)lay-inlay-hints'
+h = ':toggle lsp.display-inlay-hints'
 n = ':toggle soft-wrap.enable'
 r = ':reload-all'
 C-f = 'page_down'
